@@ -1,0 +1,6 @@
+{
+  "name": "SHINKEN DOJO — Brazilian Jiu-Jitsu",
+  "description": "Academia de Brazilian Jiu-Jitsu inspirada en la estética samurái japonesa y los videojuegos de lucha. Elige tu camino, sube de nivel y entra en el tatami.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
